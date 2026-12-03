@@ -44,7 +44,7 @@ Timeline:
 - 21:10:45 - 15 fallos desde misma IP
 - 21:11:20 - Alerta Wazuh 100200 disparada
 ```
-📄 Reports: [EN PDF](lab-01-rdp-brute-force/report/LAB-01_Incident_Report_EN.pdf) | [ES PDF](lab-01-rdp-brute-force/report/LAB-01_Informe_Incidente_ES.pdf)
+📄 Reports: [EN PDF](report/LAB-01-RDP-Brute-Force-Incident-Report-EN.pdf) | [ES PDF](report/LAB-01-RDP-Brute-Force-Informe-Incidente-ES.pdf)
 
 ## 5. Evidencias
 Ver carpeta screenshots/
